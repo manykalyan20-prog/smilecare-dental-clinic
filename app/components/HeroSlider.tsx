@@ -24,7 +24,7 @@ const slides = [
   },
   {
     image: "/images/hero/hero3.jpg",
-    title: "Dental Implants, Braces & Teeth Whitening",
+    title: "Dental Implants, Braces & Orthodontics",
     subtitle:
       "Restore your smile with dental implants, orthodontic braces, professional teeth whitening, and cosmetic dentistry.",
   },
@@ -44,7 +44,7 @@ export default function HeroSlider() {
         autoplay={{ delay: 5000, disableOnInteraction: false }}
         navigation
         pagination={{ clickable: true }}
-        loop
+        loop={true}
         className="h-[90vh]"
       >
         {slides.map((slide, index) => (
@@ -58,12 +58,12 @@ export default function HeroSlider() {
                 className="object-cover"
               />
 
-              <div className="absolute inset-0 bg-black/50" />
+              <div className="absolute inset-0 bg-gradient-to-r from-emerald-900/80 via-emerald-700/60 to-black/40" />
 
               <div className="absolute inset-0 flex items-center">
-                <div className="max-w-7xl mx-auto px-6 text-white">
+                <div className="max-w-7xl mx-auto px-6 w-full text-white">
                   <div className="max-w-2xl">
-                    <span className="inline-block bg-blue-600 px-4 py-2 rounded-full text-sm font-semibold mb-6">
+                    <span className="inline-block bg-emerald-500 px-4 py-2 rounded-full text-sm font-semibold mb-6 shadow-lg">
                       🦷 SmileCare Dental Clinic
                     </span>
 
@@ -77,7 +77,8 @@ export default function HeroSlider() {
 
                     <div className="mt-8 flex flex-wrap gap-4">
                       <Link
-                        href="/contact#appointment"
+                        href="/#appointment"
+                        scroll={true}
                         className="bg-blue-600 hover:bg-blue-700 px-8 py-4 rounded-xl font-semibold transition"
                       >
                         Book Appointment

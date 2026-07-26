@@ -7,24 +7,39 @@ export default function Hero() {
       <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
         {/* Left Content */}
         <div>
-          <span className="inline-block bg-blue-100 text-blue-700 px-4 py-2 rounded-full font-semibold mb-5">
+          <span
+            className="inline-block bg-blue-100 text-blue-700 px-4 py-2 rounded-full font-semibold mb-5"
+            data-aos="fade-right"
+          >
             🦷 Trusted Dental Care in Tirupati
           </span>
 
-          <h1 className="text-5xl lg:text-6xl font-extrabold leading-tight text-gray-900">
+          <h1
+            data-aos="fade-up"
+            className="text-5xl lg:text-6xl font-bold leading-tight mb-6"
+          >
             Healthy Smiles <br />
             Begin With <span className="text-blue-700">SmileCare</span>
           </h1>
 
-          <p className="mt-6 text-lg text-gray-600 leading-8">
+          <p
+            data-aos="fade-up"
+            data-aos-delay="150"
+            className="text-lg text-gray-600 leading-8 mb-8"
+          >
             SmileCare Dental Clinic offers advanced dental treatments,
             experienced dentists, painless procedures, and modern technology
             to keep your smile healthy and beautiful.
           </p>
 
-          <div className="mt-10 flex flex-wrap gap-4">
+          <div
+            data-aos="fade-up"
+            data-aos-delay="300"
+            className="flex flex-wrap gap-4"
+          >
             <Link
-              href="/appointment"              className="bg-blue-700 hover:bg-blue-800 text-white px-7 py-3 rounded-xl font-semibold transition"
+              href="/appointment"
+              className="bg-blue-700 hover:bg-blue-800 text-white px-7 py-3 rounded-xl font-semibold transition"
             >
               Book Appointment
             </Link>
@@ -57,7 +72,7 @@ export default function Hero() {
         </div>
 
         {/* Right Image */}
-        <div>
+        <div data-aos="zoom-in" data-aos-delay="400">
           <Image
             src="/images/hero/hero.jpg"
             alt="SmileCare Dental Clinic"

@@ -16,7 +16,8 @@ export default function CTA() {
 
         <div className="flex flex-wrap justify-center gap-4">
           <Link
-            href="/contact#appointment"
+            href="/#appointment"
+            scroll={true}
             className="bg-white text-blue-700 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition"
           >
             Book Appointment
