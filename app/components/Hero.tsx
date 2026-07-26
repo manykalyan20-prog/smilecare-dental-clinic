@@ -24,8 +24,7 @@ export default function Hero() {
 
           <div className="mt-10 flex flex-wrap gap-4">
             <Link
-              href="/contact"
-              className="bg-blue-700 hover:bg-blue-800 text-white px-7 py-3 rounded-xl font-semibold transition"
+              href="/appointment"              className="bg-blue-700 hover:bg-blue-800 text-white px-7 py-3 rounded-xl font-semibold transition"
             >
               Book Appointment
             </Link>

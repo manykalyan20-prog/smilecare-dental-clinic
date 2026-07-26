@@ -12,27 +12,27 @@ import "swiper/css/pagination";
 const slides = [
   {
     image: "/images/hero/hero1.jpg",
-    title: "Healthy Smiles Start Here",
+    title: "Best Dental Clinic in Tirupati",
     subtitle:
-      "Advanced dental care with experienced dentists and modern technology.",
+      "SmileCare Dental Clinic provides advanced dental care, root canal treatment, dental implants, braces, teeth whitening, and complete family dental services.",
   },
   {
     image: "/images/hero/hero2.jpg",
-    title: "Modern Dental Clinic",
+    title: "Advanced Dental Care with Experienced Dentists",
     subtitle:
-      "Comfortable treatment rooms, latest equipment, and painless procedures.",
+      "Modern dental clinic offering painless procedures, latest equipment, and personalized dental treatments.",
   },
   {
     image: "/images/hero/hero3.jpg",
-    title: "Beautiful & Confident Smile",
+    title: "Dental Implants, Braces & Teeth Whitening",
     subtitle:
-      "Dental implants, braces, whitening, root canal and complete smile makeover.",
+      "Restore your smile with dental implants, orthodontic braces, professional teeth whitening, and cosmetic dentistry.",
   },
   {
     image: "/images/hero/hero4.jpg",
-    title: "Care For The Whole Family",
+    title: "Complete Family Dental Care",
     subtitle:
-      "Quality dental care for children, adults and senior citizens.",
+      "Quality dental care for children, adults, and senior citizens in Tirupati.",
   },
 ];
 
@@ -77,7 +77,7 @@ export default function HeroSlider() {
 
                     <div className="mt-8 flex flex-wrap gap-4">
                       <Link
-                        href="/contact"
+                        href="/contact#appointment"
                         className="bg-blue-600 hover:bg-blue-700 px-8 py-4 rounded-xl font-semibold transition"
                       >
                         Book Appointment

@@ -1,6 +1,6 @@
 export default function AppointmentForm() {
   return (
-    <section className="py-20 bg-white">
+    <section id="appointment" className="py-20 bg-white">
       <div className="max-w-3xl mx-auto px-6">
         <div className="bg-blue-50 rounded-2xl shadow-xl p-8">
           <h2 className="text-4xl font-bold text-center text-blue-700 mb-3">
@@ -38,6 +38,16 @@ export default function AppointmentForm() {
               <option>Braces & Orthodontics</option>
               <option>General Dental Check-up</option>
             </select>
+
+            <input
+              type="date"
+              className="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            />
+
+            <input
+              type="time"
+              className="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            />
 
             <textarea
               rows={4}

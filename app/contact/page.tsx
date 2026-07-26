@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import AppointmentForm from "../components/AppointmentForm";
 
 export const metadata: Metadata = {
   title: "Contact Us",
@@ -24,7 +25,7 @@ export default function ContactPage() {
         Have questions or want to book an appointment? We'd be happy to help.
       </p>
 
-      <div className="space-y-4 text-lg">
+      <div className="space-y-4 text-lg mb-16">
         <p>
           <strong>📍 Address:</strong> 18-2-245, Air Bypass Road,
           Tirupati, Andhra Pradesh - 517501
@@ -43,9 +44,31 @@ export default function ContactPage() {
         </p>
 
         <p>
-          <strong>🌐 Website:</strong> www.smilecaretirupati.com
+          <strong>Official Website:</strong>{" "}
+          <a
+            href="https://www.smilecaretirupati.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-blue-600 hover:underline"
+          >
+            www.smilecaretirupati.com
+          </a>
+        </p>
+
+        <p>
+          <strong>Live Website:</strong>{" "}
+          <a
+            href="https://smilecare-dental-clinic-ten.vercel.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-blue-600 hover:underline"
+          >
+            smilecare-dental-clinic-ten.vercel.app
+          </a>
         </p>
       </div>
+
+      <AppointmentForm />
     </main>
   );
 }
