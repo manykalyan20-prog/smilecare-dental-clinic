@@ -32,12 +32,26 @@ export default function ContactPage() {
         </p>
 
         <p>
-          <strong>📞 Phone:</strong> +91 90000 12345
-        </p>
+          <p>
+  <strong>📞 Phone:</strong>{" "}
+  <a
+    href="tel:+919000012345"
+    className="text-blue-600 hover:underline"
+  >
+    +91 90000 12345
+  </a>
+</p>
 
         <p>
-          <strong>📧 Email:</strong> contact@smilecaretirupati.com
-        </p>
+          <p>
+  <strong>📧 Email:</strong>{" "}
+  <a
+    href="mailto:contact@smilecaretirupati.com"
+    className="text-blue-600 hover:underline"
+  >
+    contact@smilecaretirupati.com
+  </a>
+</p>
 
         <p>
           <strong>🕒 Working Hours:</strong> Monday - Saturday, 9:00 AM - 8:00 PM

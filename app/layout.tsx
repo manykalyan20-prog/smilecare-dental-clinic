@@ -10,6 +10,7 @@ import SplashScreen from "./components/SplashScreen";
 export const metadata: Metadata = {
   title: "SmileCare Dental Clinic",
   description: "SmileCare Dental Clinic Website",
+  applicationName: "SmileCare Dental Clinic",
 };
 
 export default function RootLayout({

@@ -2,9 +2,16 @@ import Link from "next/link";
 
 export default function Navbar() {
   return (
-    <nav className="bg-white shadow-md sticky top-0 z-50">
+    <nav
+      className="bg-white shadow-md sticky top-0 z-50"
+      aria-label="Main Navigation"
+    >
       <div className="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
-        <Link href="/" className="text-2xl font-bold text-blue-700">
+        <Link
+          href="/"
+          className="text-2xl font-bold text-blue-700"
+          aria-label="SmileCare Dental Clinic Home"
+        >
           SmileCare Dental Clinic
         </Link>
 

@@ -64,10 +64,17 @@ export default function AppointmentForm() {
   };
 
   return (
-    <section id="appointment" className="py-20 bg-white">
+    <section
+      id="appointment"
+      className="py-20 bg-white"
+      aria-labelledby="appointment-heading"
+    >
       <div className="max-w-3xl mx-auto px-6">
         <div className="bg-blue-50 rounded-2xl shadow-xl p-8">
-          <h2 className="text-4xl font-bold text-center text-blue-700 mb-3">
+          <h2
+            id="appointment-heading"
+            className="text-4xl font-bold text-center text-blue-700 mb-3"
+          >
             Book an Appointment
           </h2>
 
@@ -75,92 +82,142 @@ export default function AppointmentForm() {
             Schedule your dental consultation with our experienced team.
           </p>
 
-          <form onSubmit={handleSubmit} className="space-y-5">
-            
+          <form
+            onSubmit={handleSubmit}
+            className="space-y-5"
+            aria-labelledby="appointment-heading"
+          >
+            <div>
+              <label htmlFor="fullName" className="sr-only">
+                Full Name
+              </label>
+              <input
+                id="fullName"
+                type="text"
+                name="fullName"
+                aria-label="Full Name"
+                placeholder="Full Name"
+                value={formData.fullName}
+                onChange={handleChange}
+                required
+                className="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
 
-  <input
-    type="text"
-    name="fullName"
-    placeholder="Full Name"
-    value={formData.fullName}
-    onChange={handleChange}
-    required
-    className="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
-  />
+            <div>
+              <label htmlFor="email" className="sr-only">
+                Email Address
+              </label>
+              <input
+                id="email"
+                type="email"
+                name="email"
+                aria-label="Email Address"
+                placeholder="Email Address"
+                value={formData.email}
+                onChange={handleChange}
+                required
+                className="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
 
-  <input
-    type="email"
-    name="email"
-    placeholder="Email Address"
-    value={formData.email}
-    onChange={handleChange}
-    required
-    className="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
-  />
+            <div>
+              <label htmlFor="phone" className="sr-only">
+                Phone Number
+              </label>
+              <input
+                id="phone"
+                type="tel"
+                name="phone"
+                aria-label="Phone Number"
+                placeholder="Phone Number"
+                value={formData.phone}
+                onChange={handleChange}
+                required
+                className="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
 
-  <input
-    type="tel"
-    name="phone"
-    placeholder="Phone Number"
-    value={formData.phone}
-    onChange={handleChange}
-    required
-    className="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
-  />
+            <div>
+              <label htmlFor="service" className="sr-only">
+                Select Service
+              </label>
+              <select
+                id="service"
+                name="service"
+                aria-label="Select Service"
+                value={formData.service}
+                onChange={handleChange}
+                required
+                className="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              >
+                <option value="">Select a Service</option>
+                <option>Dental Implants</option>
+                <option>Root Canal Treatment</option>
+                <option>Teeth Whitening</option>
+                <option>Braces & Orthodontics</option>
+                <option>General Dental Check-up</option>
+              </select>
+            </div>
 
-  <select
-    name="service"
-    value={formData.service}
-    onChange={handleChange}
-    required
-    className="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
-  >
-    <option value="">Select a Service</option>
-    <option>Dental Implants</option>
-    <option>Root Canal Treatment</option>
-    <option>Teeth Whitening</option>
-    <option>Braces & Orthodontics</option>
-    <option>General Dental Check-up</option>
-  </select>
+            <div>
+              <label htmlFor="appointmentDate" className="sr-only">
+                Appointment Date
+              </label>
+              <input
+                id="appointmentDate"
+                type="date"
+                name="appointmentDate"
+                aria-label="Appointment Date"
+                value={formData.appointmentDate}
+                onChange={handleChange}
+                required
+                className="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
 
-  <input
-    type="date"
-    name="appointmentDate"
-    value={formData.appointmentDate}
-    onChange={handleChange}
-    required
-    className="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
-  />
+            <div>
+              <label htmlFor="appointmentTime" className="sr-only">
+                Appointment Time
+              </label>
+              <input
+                id="appointmentTime"
+                type="time"
+                name="appointmentTime"
+                aria-label="Appointment Time"
+                value={formData.appointmentTime}
+                onChange={handleChange}
+                required
+                className="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
 
-  <input
-    type="time"
-    name="appointmentTime"
-    value={formData.appointmentTime}
-    onChange={handleChange}
-    required
-    className="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
-  />
+            <div>
+              <label htmlFor="message" className="sr-only">
+                Message
+              </label>
+              <textarea
+                id="message"
+                name="message"
+                aria-label="Message"
+                rows={4}
+                placeholder="Message"
+                value={formData.message}
+                onChange={handleChange}
+                className="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
 
-  <textarea
-    rows={4}
-    name="message"
-    placeholder="Message"
-    value={formData.message}
-    onChange={handleChange}
-    className="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
-  />
-
-  <button
-    type="submit"
-    className="w-full bg-blue-700 text-white py-3 rounded-lg font-semibold hover:bg-blue-800 transition"
-  >
-    Book Appointment
-  </button>
-
-</form>
+            <button
+              type="submit"
+              aria-label="Book Appointment"
+              className="w-full bg-blue-700 text-white py-3 rounded-lg font-semibold hover:bg-blue-800 transition"
+            >
+              Book Appointment
+            </button>
+          </form>
         </div>
       </div>
     </section>
   );
 }
-         
