@@ -27,34 +27,33 @@ export default function ContactPage() {
 
       <div className="space-y-4 text-lg mb-16">
         <p>
-          <strong>📍 Address:</strong> 18-2-245, Air Bypass Road,
-          Tirupati, Andhra Pradesh - 517501
+          <strong>📍 Address:</strong> 18-2-245, Air Bypass Road, Tirupati,
+          Andhra Pradesh - 517501
         </p>
 
         <p>
-          <p>
-  <strong>📞 Phone:</strong>{" "}
-  <a
-    href="tel:+919000012345"
-    className="text-blue-600 hover:underline"
-  >
-    +91 90000 12345
-  </a>
-</p>
+          <strong>📞 Phone:</strong>{" "}
+          <a
+            href="tel:+919000012345"
+            className="text-blue-600 hover:underline"
+          >
+            +91 90000 12345
+          </a>
+        </p>
 
         <p>
-          <p>
-  <strong>📧 Email:</strong>{" "}
-  <a
-    href="mailto:contact@smilecaretirupati.com"
-    className="text-blue-600 hover:underline"
-  >
-    contact@smilecaretirupati.com
-  </a>
-</p>
+          <strong>📧 Email:</strong>{" "}
+          <a
+            href="mailto:contact@smilecaretirupati.com"
+            className="text-blue-600 hover:underline"
+          >
+            contact@smilecaretirupati.com
+          </a>
+        </p>
 
         <p>
-          <strong>🕒 Working Hours:</strong> Monday - Saturday, 9:00 AM - 8:00 PM
+          <strong>🕒 Working Hours:</strong> Monday - Saturday, 9:00 AM - 8:00
+          PM
         </p>
 
         <p>
